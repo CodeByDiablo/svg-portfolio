@@ -8,9 +8,6 @@ Submitted by:
 in partial fulfillment for the award of the degree of  
 **Bachelor of Computer Applications**
 
-IN  
-**Computer Applications**
-
 **Chandigarh University**  
 **April 2026**
 
